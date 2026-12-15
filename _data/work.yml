@@ -7,14 +7,14 @@
 #
 # Required: type, title, summary
 # Optional: client, outcomes, duration, team
-# type: Migration | Modernization | AI deployment | Product build
+# type: AI agent | Product build | Migration | Modernization
 
-- type: Migration
-  title: "Legacy C# desktop app migrated to a modern web application"
-  summary: "The client relied on a legacy C# desktop application that had to be installed and updated machine by machine. We migrated it to a modern web application that runs in the browser."
+- type: AI agent
+  title: "A configuration helper bot powered by a small language model"
+  summary: "We built a bot that helps users through configuration, running on a small language model (SLM): a compact model that is cheaper and faster to run than a large general-purpose one."
   outcomes:
-    - "Runs in any browser, with no desktop installs to manage"
-    - "One deployment updates every user at once"
+    - "Answers configuration questions in plain language"
+    - "Runs on an SLM instead of a large general-purpose model"
 
 - type: Product build
   title: "A social media platform built for elder care"
@@ -23,9 +23,9 @@
     - "Greenfield build covering product, backend, and front end"
     - "Purpose-built for elder care rather than adapted from a generic social app"
 
-- type: AI deployment
-  title: "A configuration helper bot powered by a small language model"
-  summary: "We built a bot that helps users through configuration, running on a small language model (SLM): a compact model that is cheaper and faster to run than a large general-purpose one."
+- type: Migration
+  title: "Legacy C# desktop app migrated to a modern web application"
+  summary: "The client relied on a legacy C# desktop application that had to be installed and updated machine by machine. We migrated it to a modern web application that runs in the browser."
   outcomes:
-    - "Answers configuration questions in plain language"
-    - "Runs on an SLM instead of a large general-purpose model"
+    - "Runs in any browser, with no desktop installs to manage"
+    - "One deployment updates every user at once"
